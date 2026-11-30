@@ -1,13 +1,12 @@
 ---
-applyTo: "**/{literature,literature-notes,reading-notes,references}/**"
+description: "Use when creating or editing literature notes, source summaries, or reading matrices."
+applyTo: ["**/literature/**/*.md", "**/literature-notes/**/*.md", "**/reading-notes/**/*.md"]
 ---
 
-# Literature notes
+# Literature Note Records
 
-- Record full bibliographic metadata as verified from the paper or a trusted catalogue. Keep DOI/URL and access date where relevant; never infer missing metadata.
-- For each source, distinguish the research question, theoretical framing, data/sample, method, main findings, limitations, and relevance to this dissertation.
-- Use page numbers for direct quotations and precise claims when available. Clearly label paraphrases and retain citation details.
-- Assess evidence quality and transferability, including sample, setting, assumptions, validity, bias, and conflicts of interest.
-- Link notes to the research question and emerging themes. Record contradictions and unanswered questions rather than forcing consensus.
-- Treat literature matrices as synthesis aids, not substitutes for critical narrative analysis.
-- Mark uncertain or unverified details as `VERIFY`; do not turn them into factual prose.
+- Record bibliographic details from the source or a trusted catalogue; retain DOI or URL and access date where relevant. Mark unavailable fields `VERIFY` rather than inferring them.
+- Capture each source's question, framing, context or sample, method, findings, limitations, and relevance to the dissertation.
+- Distinguish quotations from paraphrases. Include page references for quotations and precise source claims when available.
+- Note evidence-quality and transferability limits, including assumptions, bias, and conflicts of interest where reported.
+- Link each record to the relevant research question or theme, and retain contradictions as unresolved evidence rather than forcing consensus.

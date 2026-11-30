@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "python-best-practices": {
+      "source": "cisco-open/ai-harness-toolkit",
+      "commit": "32be69856336795ecb03366820a34a361a9ea6a2",
+      "sourceType": "github",
+      "skillPath": "skills/python-best-practices/SKILL.md",
+      "computedHash": "4b81eb3a386df1b4421b73f7b29d29eaf5e62a4840b6ecf02000528dd87f7983"
+    }
+  }
+}
