@@ -1,0 +1,76 @@
+@workspace I need you to act as an expert MSc Computer Science Academic Advisor and AI/Software Systems Architect. Follow these steps strictly in order:
+
+### Step 1: Analyze Module Documentation
+Read and analyze all files inside `C:\Users\cruzsan\Documents\WLV-MSc-AI\00_Master’s_Dissertation\Dissertation_Module_Docs` (including the module handbook, marking rubrics, `7CS077_Proposal_Assessment_Brief.docx`, and `7CS077_Dissertation_Assessment_Report.docx`). Extract all formatting rules, word count limits, learning outcomes (LO1–LO3), ethical requirements, and rubric grading criteria.
+
+### Step 2: Evaluate & Refine the Two Dissertation Options
+Compare **Option 1** and **Option 2** below against the 7CS077 assessment requirements and timeline:
+- **Milestone 1:** `7CS077_Draft_Proposal.md` (Formative tutor review, ungraded)
+- **Milestone 2:** Summative Proposal (`7CS077_Proposal_Assessment_Brief.docx`) — Due **January 11, 2027** (15% of final grade)
+- **Milestone 3:** Full Dissertation Report (`7CS077_Dissertation_Assessment_Report.docx`) — Due **March 8, 2027** (85% of final grade)
+
+For both options, perform a deep technical and academic review to identify what information, methodologies, datasets, baselines, or evaluation metrics should be **added, refined, or removed** so every section aligns with a distinction-level MSc dissertation.
+
+### Step 3: Output Recommendation in Chat
+In your chat response, provide:
+1. A clear, justified recommendation on **which option is the strongest choice** for completing a high-scoring artefact and 7,000-word dissertation before the March 8, 2027 deadline.
+2. Specific additions/removals required for the winning option to satisfy every section of the proposal and dissertation rubrics (including Harvard referencing placeholders and LSEP/Ethical considerations).
+
+### Step 4: Generate ONLY the Draft Proposal File
+Once you select the best option, create **ONLY** the formative draft proposal file at:
+`C:\Users\cruzsan\Documents\WLV-MSc-AI\00_Master’s_Dissertation\Dissertation_Workspace\7CS077_Draft_Proposal.md`
+
+- Do **not** generate the final proposal or full dissertation yet—only `7CS077_Draft_Proposal.md`.
+- Structure `7CS077_Draft_Proposal.md` to cover all required sections from the module brief (Working Title, Problem Context & Motivation, Research Question(s), Aim & Measurable Objectives, Preliminary Literature Review with Harvard citations, Proposed Methodology & System Architecture, Evaluation/Testing Plan, Ethical & Legal Considerations, and Project Timeline mapped to Jan 11 and Mar 8, 2027).
+
+# Option 1
+
+Option 1: This project implements a five-layer, event-driven algorithmic trading system designed to manage a concentrated, long-only equity portfolio capped at 10 positions across short-, mid-, and long-term horizons.
+
+
+1. Fundamental & Valuation Layer (Screening & Intrinsic Value Engine)
+
+Fundamental & Valuation Layer: Implements a deterministic screening pipeline over a point-in-time historical equity dataset (mitigating survivorship and lookahead bias) using quantitative quality-value filters derived from Graham (2006) and Buffett’s capital-allocation principles—specifically Return on Invested Capital (ROIC > 15%), Debt-to-Equity (D/E < 0.5), and multi-year Free Cash Flow (FCF) stability. Candidate equities passing the filter are evaluated via an automated multi-stage Discounted Cash Flow (DCF) and Owner Earnings valuation engine to compute intrinsic value, advancing only top-ranked securities trading at a minimum 25% Margin of Safety for multi-horizon (short-, mid-, and long-term) capital allocation.
+
+2. Technical & Execution Layer (Regime Filtering & Order Management System)
+
+Technical & Execution Layer: Decomposes macro-sentiment and market-volatility indicators—specifically VIX term structure, CBOE put/call skew, high-yield credit spreads, and market breadth—into normalized regime states alongside multi-timeframe microstructure features (Volume-Weighted Average Price [VWAP] deviations and Average True Range [ATR] volatility thresholds) to time short-, mid-, and long-term entries and exits. Execution is engineered as an asynchronous, event-driven Python pipeline interfacing with the Interactive Brokers (IBKR) Trader Workstation API via the ib_async library (a maintained fork of ib_insync), utilizing Smart Order Routing (SOR), algorithmic order slicing (TWAP/VWAP and Adaptive IBALGOs), and automated pre-trade risk collars to minimize slippage and market impact.
+
+3. Portfolio Construction & Risk Management Layer (Constrained Optimization Engine)
+
+Portfolio Construction & Risk Management Layer: Allocates capital across a concentrated, long-only equity portfolio capped at a maximum of 10 positions using a Black-Litterman allocation model (Black and Litterman, 1992) paired with Ledoit-Wolf shrinkage covariance estimation (Ledoit and Wolf, 2004). Position weights are dynamically scaled via inverse-ATR volatility parity and Fractional Kelly sizing conditioned on asymmetric risk-to-reward (R:R) thresholds across short-, mid-, and long-term horizons. To mitigate idiosyncratic concentration risk, real-time exposure is constrained by single-equity weight caps (≤ 15%–20%), sector correlation limits, Conditional Value at Risk (CVaR) bounds, and automated drawdown circuit breakers that rotate de-risked capital into cash reserves or short-duration Treasuries during adverse volatility regimes.
+
+
+4. Backtesting, Validation & Benchmarking Layer (Addresses LO2 & "Reproducibility of Results")
+
+Backtesting & Empirical Validation Layer: Evaluates the unified trading architecture via an event-driven backtesting framework utilising Walk-Forward Optimization (WFO) and Combinatorial Purged Cross-Validation (CPCV) (López de Prado, 2018) to prevent temporal data leakage and overfitting across varying market regimes. System performance is empirically benchmarked against three baselines—(1) a passive buy-and-hold index benchmark (e.g., S&P 500), (2) an equal-weighted (1/N) portfolio of the screened fundamental universe, and (3) a pure technical momentum strategy—assessed using risk-adjusted metrics including Sharpe Ratio, Sortino Ratio, Calmar Ratio, Maximum Drawdown (MDD), and Transaction Cost Analysis (TCA) slippage attribution.
+
+5. Governance, Telemetry & Compliance Layer (Addresses LO3: Legal, Social, Ethical & Professional Issues)
+
+Governance, Telemetry & Compliance Layer: Enforces operational resilience and regulatory alignment through structured audit logging, real-time state persistence, and automated kill-switch circuit breakers designed to prevent runaway order loops or flash-crash amplification in accordance with algorithmic trading governance standards (e.g., MiFID II RTS 6 and SEC Rule 15c3-5 risk controls). All execution decisions, API latency metrics, and portfolio state transitions are logged to ensure full deterministic reproducibility for academic audit, while live validation is restricted to simulated paper-trading environments to eliminate retail financial harm and market-manipulation risks.
+
+
+# Option 2
+
+Option 2 (Agentic AIOps & Digital Twin Verification Platform for Multi-Site Enterprise Networks): Design and evaluate a five-layer Intent-Based Networking (IBN) and AIOps platform that unifies management, telemetry, and safe automation across heterogeneous multi-site enterprise infrastructures. Linking a centralized Azure-hosted Ubuntu 24.04 server with distributed Ubuntu 24.04 site proxies across three distinct branches—Toronto (Cisco IOS-XE & Cisco FDM), Burnaby (Cisco IOS-XE & Cisco ASA/ASDM), and Mississauga (Cisco IOS-XE, Cisco WLC, & FortiGate 40F)—the system ingests granular time-series telemetry, flows, and live topology graphs. To prevent catastrophic configuration errors (such as Spanning Tree Protocol loops or accidental uplink shutdowns) and LLM hallucinations, the platform pairs an Agentic RAG network copilot with a deterministic Network Digital Twin / Formal Verification engine (Batfish/Containerlab), presenting operators with a split-pane diff comparing current state against simulated post-change blast-radius impact prior to approval. The architecture further automates multi-vendor Zero-Touch Provisioning, transactional snapshots/rollbacks, continuous CIS/CVE compliance reporting, and wired/wireless segmentation, empirically evaluated in an emulated multi-site testbed using Mean Time to Remediate (MTTR), pre-change fault-catch rate, and configuration accuracy against manual CLI baselines.
+
+
+1. Distributed Control & Telemetry Ingestion Layer (Multi-Site Hybrid Fabric)
+
+Distributed Control & Telemetry Ingestion Layer: Establishes a hub-and-spoke observability and control plane linking a centralized Azure-hosted Ubuntu Server 24.04 orchestrator with remote site-level Ubuntu 24.04 edge proxies across heterogeneous enterprise branches—specifically Site T3 (Toronto: Cisco IOS-XE Core/Access & Cisco FDM), Site BTC (Burnaby: Cisco IOS-XE & Cisco ASA/ASDM), and Site Middlegate (Mississauga: Cisco IOS-XE, Cisco WLC, & FortiGate 40F). Overcomes NAT, dynamic public IP, and multi-vendor fragmentation by aggregating streaming telemetry (gNMI/Model-Driven Telemetry, SNMPv3, NetFlow/IPFIX, and Syslog) into a unified time-series continuum alongside automated LLDP/CDP topology graph discovery.
+
+2. Intent-Based Provisioning & Hitless Change Control Layer (Infrastructure-as-Code)
+
+Intent-Based Provisioning & Hitless Change Control Layer: Translates vendor-agnostic YAML/JSON intent definitions into deterministic, codified device configurations across Cisco IOS-XE, FDM/ASA, WLC, and FortiOS platforms using Nornir/Netmiko and REST APIs. Supports Zero-Touch Provisioning (ZTP) and guided workflows while enforcing transactional change management—capturing pre-change configuration snapshots, orchestrating staged hitless upgrades, and executing automated state-verified rollbacks if post-change health checks fail.
+
+3. Cognitive Analytics & Digital Twin Verification Layer (The Core AI/ML Research Engine)
+
+Cognitive Analytics & Digital Twin Verification Layer: Combines unsupervised anomaly detection (e.g., Isolation Forests/LSTM autoencoders on time-series telemetry) with an Agentic RAG (Retrieval-Augmented Generation) copilot grounded in vendor documentation and live network state. Crucially, to eliminate LLM configuration hallucinations and catastrophic human errors (such as Spanning Tree Protocol [STP] loops or accidental uplink isolation), proposed changes are first executed inside a Network Digital Twin / Formal Verification Engine (e.g., Batfish / Containerlab). A split-pane human-in-the-loop (HITL) interface displays the current running state alongside deterministic simulated blast-radius predictions (routing diffs, STP topology shifts, and ACL reachability impacts) prior to cryptographic operator approval.
+
+4. Continuous Compliance, Vulnerability & Segmentation Layer (Zero-Trust Governance)
+
+Continuous Compliance, Vulnerability & Segmentation Layer: Continuously audits live device state against codified golden-config baselines and CIS/NIST security benchmarks to detect configuration drift, CVE advisories, and vendor bug exposures, generating automated monthly compliance reports and remediation pull requests. Enforces cross-vendor micro-segmentation policies, Wireless Intrusion Prevention System (WIPS) anomaly correlation via Cisco WLC telemetry, and identity-aware access controls across wired and wireless edges.
+
+5. Empirical Evaluation, Benchmarking & LSEP Layer (Fulfills 7CS077 LO2 & LO3)
+
+Empirical Evaluation & Governance Layer: Validates the architecture within an emulated multi-site testbed mirroring the three-branch topology (T3, BTC, Middlegate) rather than live production networks to eliminate operational downtime risks (LO3). System efficacy is benchmarked against manual CLI administration and traditional static script execution across quantitative metrics: Mean Time to Detect (MTTD), Mean Time to Remediate (MTTR), Pre-Change Fault Catch Rate (e.g., percentage of injected STP/ACL misconfigurations blocked by the Digital Twin prior to deployment), LLM Hallucination/Syntax Error Rate, and End-to-End Change Execution Latency.
