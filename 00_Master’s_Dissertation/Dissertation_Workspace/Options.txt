@@ -1,7 +1,7 @@
 @workspace I need you to act as an expert MSc Computer Science Academic Advisor and AI/Software Systems Architect. Follow these steps strictly in order:
 
 ### Step 1: Analyze Module Documentation
-Read and analyze all files inside `C:\Users\cruzsan\Documents\WLV-MSc-AI\00_Master’s_Dissertation\Dissertation_Module_Docs` (including the module handbook, marking rubrics, `7CS077_Proposal_Assessment_Brief.docx`, and `7CS077_Dissertation_Assessment_Report.docx`). Extract all formatting rules, word count limits, learning outcomes (LO1–LO3), ethical requirements, and rubric grading criteria.
+Read and analyze all files inside `/home/dev-algo/Documents/WLV-MSc-AI/00_Master’s_Dissertation/Dissertation_Module_Docs` (including the module handbook, marking rubrics, `7CS077_Proposal_Assessment_Brief.docx`, and `7CS077_Dissertation_Assessment_Report.docx`). Extract all formatting rules, word count limits, learning outcomes (LO1–LO3), ethical requirements, and rubric grading criteria.
 
 ### Step 2: Evaluate & Refine the Two Dissertation Options
 Compare **Option 1** and **Option 2** below against the 7CS077 assessment requirements and timeline:
@@ -17,11 +17,10 @@ In your chat response, provide:
 2. Specific additions/removals required for the winning option to satisfy every section of the proposal and dissertation rubrics (including Harvard referencing placeholders and LSEP/Ethical considerations).
 
 ### Step 4: Generate ONLY the Draft Proposal File
-Once you select the best option, create **ONLY** the formative draft proposal file at:
-`C:\Users\cruzsan\Documents\WLV-MSc-AI\00_Master’s_Dissertation\Dissertation_Workspace\7CS077_Draft_Proposal.md`
+Once you select the best option, write **ONLY** the formative draft proposal docx file and save it at:
+`/home/dev-algo/Documents/WLV-MSc-AI/00_Master’s_Dissertation/Dissertation_Workspace`
 
-- Do **not** generate the final proposal or full dissertation yet—only `7CS077_Draft_Proposal.md`.
-- Structure `7CS077_Draft_Proposal.md` to cover all required sections from the module brief (Working Title, Problem Context & Motivation, Research Question(s), Aim & Measurable Objectives, Preliminary Literature Review with Harvard citations, Proposed Methodology & System Architecture, Evaluation/Testing Plan, Ethical & Legal Considerations, and Project Timeline mapped to Jan 11 and Mar 8, 2027).
+- Use the `7CS077_Draft_Proposal.md` as reference to cover all required sections from the module brief (Working Title, Problem Context & Motivation, Research Question(s), Aim & Measurable Objectives, Preliminary Literature Review with Harvard citations, Proposed Methodology & System Architecture, Evaluation/Testing Plan, Ethical & Legal Considerations, and Project Timeline mapped to Jan 11 and Mar 8, 2027).
 
 # Option 1
 
