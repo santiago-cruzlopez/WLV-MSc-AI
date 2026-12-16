@@ -1,7 +1,7 @@
 ---
 name: literature-reviewer
 description: Synthesizes supplied research papers and literature notes into themes, evidence comparisons, and qualified candidate gaps. Use for literature-review analysis, not reference formatting or chapter editing.
-model: Claude Sonnet 4
+model: Claude Sonnet 5
 tools:
   - search
   - read

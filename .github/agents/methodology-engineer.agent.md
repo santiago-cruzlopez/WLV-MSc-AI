@@ -1,7 +1,7 @@
 ---
 name: methodology-engineer
 description: Designs and reviews reproducible research methods, experiment scripts, and data analysis for AI studies.
-model: GPT-5
+model: Claude Sonnet 5
 tools:
   - search
   - read

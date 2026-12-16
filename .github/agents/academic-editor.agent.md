@@ -1,7 +1,7 @@
 ---
 name: academic-editor
 description: Refines dissertation prose and structure for clarity, flow, precision, and formal academic style while preserving the author's argument.
-model: Claude Sonnet 4
+model: Claude Sonnet 5
 tools:
   - read
   - edit
